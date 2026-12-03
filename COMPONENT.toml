@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-web-proxy"
+kind = "component"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+id = "sigmaos-web-proxy"
+description = "SigmaOS sigmaos-web-proxy component"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
