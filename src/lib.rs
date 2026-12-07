@@ -32,6 +32,12 @@ pub struct ProxyConfig {
     pub rules: BTreeMap<String, ProxyRule>,
 }
 
+impl Default for ProxyConfig {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl ProxyConfig {
     pub fn new() -> Self {
         Self {
