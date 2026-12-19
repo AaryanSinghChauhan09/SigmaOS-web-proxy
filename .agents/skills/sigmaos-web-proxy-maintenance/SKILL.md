@@ -1,6 +1,6 @@
 ---
 name: sigmaos-web-proxy-maintenance
-description: Maintain SigmaOS-web-proxy (sigmaos): SigmaOS sigmaos-web-proxy component
+description: "Maintain SigmaOS-web-proxy (sigmaos): SigmaOS sigmaos-web-proxy component"
 ---
 
 # SigmaOS-web-proxy Maintenance & Parity Skill
