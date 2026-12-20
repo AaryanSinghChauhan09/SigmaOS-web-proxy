@@ -1,6 +1,6 @@
 # SigmaOS-web-proxy
 
-SigmaOS sigmaos-web-proxy component
+SigmaOS web proxy manager.
 
 ## Overview
 
