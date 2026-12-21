@@ -4,7 +4,7 @@ SigmaOS web proxy manager.
 
 ## Overview
 
-`SigmaOS-web-proxy` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-web-proxy` — SigmaOS web proxy manager. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
