@@ -1,19 +1,35 @@
 # SigmaOS-web-proxy
 
-SigmaOS component: **web-proxy**.
+> SigmaOS web proxy manager
 
-## Overview
-Web proxy manager for SigmaOS.
+Manages HTTP/HTTPS proxy configuration for SigmaOS — per-user and
+system-wide proxy profiles, PAC/script support, and environment export
+(`http_proxy`/`https_proxy`/`no_proxy`).
 
-## Commands
+## Details
 
-`sigmaos-web-proxy` — Web proxy manager.
+- **Kind:** binary (`sigmaos_web_proxy`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
-- add/list/enable/disable/set-port/path
-- State persists under `$XDG_STATE_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Usage
+
+```sh
+sigmaos-web-proxy <add|list|remove|enable|disable|set-port> [name] [url]
+sigmaos-web-proxy --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-network-config](https://github.com/AaryanSinghChauhan09/SigmaOS-network-config)
+- [SigmaOS-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall)
