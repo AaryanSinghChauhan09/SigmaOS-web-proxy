@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS web proxy manager
- SigmaOS web proxy manager
+ SigmaOS component: SigmaOS web proxy manager
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
