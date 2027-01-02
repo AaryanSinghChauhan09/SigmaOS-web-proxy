@@ -1,6 +1,7 @@
 ## SigmaOS-web-proxy
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-web-proxy — Development Plan
 - [web-proxy_Wiki](web-proxy_Wiki.md) — SigmaOS-web-proxy Component Wiki
 
 ## Fleet
